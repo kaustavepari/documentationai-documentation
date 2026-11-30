@@ -1,0 +1,10 @@
+type Room {
+  id: ID!
+  name: String!
+}
+
+type Query {
+  "A room by its id"
+  room(id: ID!): Room
+  rooms: [Room!]!
+}

@@ -1,0 +1,12 @@
+openapi: 3.0.3
+info:
+  title: Chat admin API
+  version: 1.0.0
+paths:
+  /rooms:
+    get:
+      summary: List rooms
+      operationId: listRooms
+      responses:
+        '200':
+          description: The rooms
