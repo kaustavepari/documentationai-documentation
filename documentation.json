@@ -607,12 +607,6 @@
     }
   },
   "favicon": "https://test-dai.imgix.net/org-c25d6fdc-85fd-46d6-85a9-a05b52e047c4/doc-ec419c28-dd19-4573-8d2d-f249c75df1f6/1795609216880-6xm0byr93kb-favicon-light.png?fm=auto&auto=compress%2Cformat",
-  "background": {
-    "color": {
-      "dark": "#013d98",
-      "light": "#7d6940"
-    }
-  },
   "description": "Guides and API reference for the Starter Kit platform",
   "customCss": [
     {
@@ -623,5 +617,11 @@
     {
       "src": "scripts/remove-credit.js"
     }
-  ]
+  ],
+  "background": {
+    "color": {
+      "light": "#ffffff",
+      "dark": "#121212"
+    }
+  }
 }
