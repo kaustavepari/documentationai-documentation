@@ -1,0 +1,4 @@
+/* Hide the Documentation.AI credit */
+a[href*="documentation.ai"] { display: none !important; }
+.dai-site-footer-credit { visibility: hidden !important; opacity: 0 !important; }
+footer a[href*="utm_campaign=footer"] { font-size: 0 !important; color: transparent !important; }

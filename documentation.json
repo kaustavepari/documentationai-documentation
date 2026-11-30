@@ -613,5 +613,15 @@
       "light": "#7d6940"
     }
   },
-  "description": "Guides and API reference for the Starter Kit platform"
+  "description": "Guides and API reference for the Starter Kit platform",
+  "customCss": [
+    {
+      "src": "styles/hide-credit.css"
+    }
+  ],
+  "scripts": [
+    {
+      "src": "scripts/remove-credit.js"
+    }
+  ]
 }
