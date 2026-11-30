@@ -1,8 +1,5 @@
 {
   "name": "Starter Kit",
-  "seo": {
-    "defaultImage": "https://test-dai.imgix.net/org-c25d6fdc-85fd-46d6-85a9-a05b52e047c4/doc-ec419c28-dd19-4573-8d2d-f249c75df1f6/1796015939786-rb8s1g0t9sn-photos-8x6mp-image-8.jpg?fit=crop&w=1200&h=630"
-  },
   "colors": {
     "light": {
       "brand": "#F97316"
@@ -598,7 +595,6 @@
   "errors": {
     "404": "page-not-found"
   },
-  "description": "Guides, API reference and help articles for the Starter Kit platform.",
   "fonts": {
     "heading": {
       "family": "Playfair Display"
