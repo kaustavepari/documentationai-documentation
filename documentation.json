@@ -262,6 +262,11 @@
                             "href": "https://status.northwind.dev",
                             "icon": "activity",
                             "target": "_self"
+                          },
+                          {
+                            "title": "Status page",
+                            "href": "https://status.northwind.dev",
+                            "icon": "fa-solid:a"
                           }
                         ]
                       }
@@ -521,7 +526,31 @@
     ]
   },
   "sidebar": {
-    "wrap": false
+    "wrap": false,
+    "anchors": [
+      {
+        "title": "Get started",
+        "href": "/cloud-platform/v1/en/guides/overview",
+        "icon": "rocket"
+      },
+      {
+        "title": "Community",
+        "href": "https://discord.gg/northwind",
+        "color": {
+          "light": "#5865f2",
+          "dark": "#8ea1ff"
+        },
+        "icon": "fa-brands:discord"
+      },
+      {
+        "title": "Status",
+        "href": "https://status.northwind.dev",
+        "color": {
+          "light": "#16a34a"
+        },
+        "icon": "activity"
+      }
+    ]
   },
   "footer": {
     "links": [
