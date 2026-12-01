@@ -209,10 +209,20 @@
       },
       {
         "product": "version2",
-        "pages": [
+        "dropdowns": [
           {
-            "title": "introduction of second product",
-            "path": "introduction-of-second-product"
+            "dropdown": "Product guides",
+            "pages": [
+              {
+                "title": "introduction of second product",
+                "path": "introduction-of-second-product"
+              }
+            ]
+          },
+          {
+            "dropdown": "API status",
+            "href": "https://status.northwind.dev/api",
+            "target": "_self"
           }
         ]
       },
@@ -242,6 +252,16 @@
                             "title": "Installation",
                             "path": "cloud-platform/v1/en/guides/installation",
                             "icon": "terminal"
+                          },
+                          {
+                            "title": "Payment webhooks",
+                            "path": "payment-webhooks"
+                          },
+                          {
+                            "title": "Status page",
+                            "href": "https://status.northwind.dev",
+                            "icon": "activity",
+                            "target": "_self"
                           }
                         ]
                       }
@@ -257,6 +277,11 @@
                         "icon": "lock"
                       }
                     ]
+                  },
+                  {
+                    "tab": "Community",
+                    "icon": "users",
+                    "href": "https://community.northwind.dev"
                   }
                 ],
                 "footer": {
@@ -622,6 +647,30 @@
     "color": {
       "light": "#ffffff",
       "dark": "#121212"
+    }
+  },
+  "navbar": {
+    "actions": {
+      "primary": {
+        "title": "Sign up",
+        "link": "https://app.northwind.dev/signup"
+      },
+      "links": [
+        {
+          "title": "Status",
+          "link": "https://status.northwind.dev",
+          "target": "_self"
+        },
+        {
+          "title": "Blog",
+          "link": "https://northwind.dev/blog"
+        },
+        {
+          "title": "GitHub",
+          "link": "https://github.com/northwind/payments",
+          "icon": "github"
+        }
+      ]
     }
   }
 }
