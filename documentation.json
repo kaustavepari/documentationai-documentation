@@ -783,5 +783,10 @@
         }
       }
     ]
-  }
+  },
+  "related-pages": {
+    "limit": 3,
+    "enabled": true
+  },
+  "template": "atlas"
 }
