@@ -564,7 +564,8 @@
         },
         "icon": "activity"
       }
-    ]
+    ],
+    "title-wrap": false
   },
   "footer": {
     "links": [
@@ -659,7 +660,7 @@
     },
     "copyright": "© 2026 Starter Kit, Inc. All rights reserved."
   },
-  "template": "classic",
+  "template": "atlas",
   "errors": {
     "404": "page-not-found"
   },
