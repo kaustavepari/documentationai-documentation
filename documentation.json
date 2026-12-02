@@ -26,6 +26,20 @@
                     "pages": []
                   },
                   {
+                    "group": "Group holding only an empty group",
+                    "pages": [
+                      {
+                        "group": "Inner empty group",
+                        "pages": []
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Group with only its own page",
+                    "path": "photos-8x6mp",
+                    "pages": []
+                  },
+                  {
                     "title": "Introduction",
                     "path": "introduction",
                     "icon": "home"
@@ -48,10 +62,6 @@
                   {
                     "title": "Webhooks guide",
                     "path": "webhooks-guide-3"
-                  },
-                  {
-                    "title": "photos 8x6mp",
-                    "path": "photos-8x6mp"
                   }
                 ],
                 "expandable": true
@@ -68,25 +78,45 @@
                     "path": "automation-by-application/desktop-app-test-automation/execution-of-algoqa-generated-scripts-in-testcomplete/execution-of-algoqa-generated-test-scripts-in-testcomplete-and-viewing-the-report"
                   },
                   {
+                    "group": "Checks in depth",
+                    "pages": [
+                      {
+                        "title": "Descriptions",
+                        "path": "descriptions"
+                      },
+                      {
+                        "group": "Editor internals",
+                        "pages": [
+                          {
+                            "title": "Pasted images",
+                            "path": "pasted-images"
+                          },
+                          {
+                            "group": "Deepest level, with a title long enough to wrap",
+                            "pages": [
+                              {
+                                "title": "Table cells",
+                                "path": "table-cells-porišiť"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Unbrokenwordthatisfarwiderthanthesidebarcolumnanditkeepsgoing",
+                    "pages": [
+                      {
+                        "title": "Locator Mapping",
+                        "path": "locator-mapping"
+                      }
+                    ]
+                  },
+                  {
                     "title": "Editor checks",
                     "path": "editor-checks-renamed",
                     "badge": "Beta"
-                  },
-                  {
-                    "title": "Descriptions",
-                    "path": "descriptions"
-                  },
-                  {
-                    "title": "Pasted images",
-                    "path": "pasted-images"
-                  },
-                  {
-                    "title": "Table cells",
-                    "path": "table-cells-porišiť"
-                  },
-                  {
-                    "title": "Locator Mapping",
-                    "path": "locator-mapping"
                   },
                   {
                     "title": "Smart Ordering",
@@ -128,6 +158,10 @@
                 "pages": [],
                 "expandable": true,
                 "path": "github-api-overview"
+              },
+              {
+                "group": "Empty top-level group",
+                "pages": []
               }
             ]
           },
@@ -164,6 +198,10 @@
                 "title": "Help Center",
                 "path": "help-center",
                 "icon": "home"
+              },
+              {
+                "group": "Empty root group",
+                "pages": []
               },
               {
                 "group": "FAQs",
