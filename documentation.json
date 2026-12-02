@@ -701,5 +701,29 @@
         }
       ]
     }
+  },
+  "global": {
+    "anchors": [
+      {
+        "title": "Get started",
+        "href": "/cloud-platform/v1/en/guides/overview"
+      },
+      {
+        "title": "Community",
+        "href": "https://discord.com/invite/northwind",
+        "color": {
+          "light": "#5865f2",
+          "dark": "#8ea1ff"
+        }
+      },
+      {
+        "title": "Status",
+        "href": "https://status.northwind.dev",
+        "color": {
+          "light": "#16a34a",
+          "dark": "#4ade80"
+        }
+      }
+    ]
   }
 }
