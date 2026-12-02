@@ -267,6 +267,10 @@
                             "title": "Status page",
                             "href": "https://status.northwind.dev",
                             "icon": "fa-solid:a"
+                          },
+                          {
+                            "title": "Payment webhooks guide",
+                            "href": "/webhooks-guide"
                           }
                         ]
                       }
@@ -287,6 +291,10 @@
                     "tab": "Community",
                     "icon": "users",
                     "href": "https://community.northwind.dev"
+                  },
+                  {
+                    "tab": "Changelog",
+                    "href": "/changelog"
                   }
                 ],
                 "footer": {
@@ -691,8 +699,8 @@
           "target": "_self"
         },
         {
-          "title": "Blog",
-          "link": "https://northwind.dev/blog"
+          "title": "Changelog",
+          "link": "/changelog"
         },
         {
           "title": "GitHub",
@@ -706,7 +714,8 @@
     "anchors": [
       {
         "title": "Get started",
-        "href": "/cloud-platform/v1/en/guides/overview"
+        "href": "/cloud-platform/v1/en/guides/overview",
+        "icon": "rocket"
       },
       {
         "title": "Community",
@@ -714,7 +723,8 @@
         "color": {
           "light": "#5865f2",
           "dark": "#8ea1ff"
-        }
+        },
+        "icon": "fa-brands:discord"
       },
       {
         "title": "Status",
@@ -722,6 +732,15 @@
         "color": {
           "light": "#16a34a",
           "dark": "#4ade80"
+        }
+      },
+      {
+        "title": "discord",
+        "href": "https://www.google.com",
+        "icon": "fa-solid:3",
+        "color": {
+          "light": "#705038",
+          "dark": "#a38d75"
         }
       }
     ]
