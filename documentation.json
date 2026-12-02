@@ -575,7 +575,6 @@
     ]
   },
   "sidebar": {
-    "wrap": false,
     "anchors": [
       {
         "title": "Get started",
@@ -599,8 +598,7 @@
         },
         "icon": "activity"
       }
-    ],
-    "title-wrap": false
+    ]
   },
   "footer": {
     "links": [
@@ -695,7 +693,6 @@
     },
     "copyright": "© 2026 Starter Kit, Inc. All rights reserved."
   },
-  "template": "atlas",
   "errors": {
     "404": "page-not-found"
   },
