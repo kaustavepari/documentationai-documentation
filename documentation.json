@@ -81,10 +81,6 @@
                     "group": "Checks in depth",
                     "pages": [
                       {
-                        "title": "Descriptions",
-                        "path": "descriptions"
-                      },
-                      {
                         "group": "Editor internals",
                         "pages": [
                           {
@@ -102,7 +98,8 @@
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "path": "descriptions"
                   },
                   {
                     "group": "Unbrokenwordthatisfarwiderthanthesidebarcolumnanditkeepsgoing",
@@ -602,7 +599,8 @@
         },
         "icon": "activity"
       }
-    ]
+    ],
+    "title-wrap": false
   },
   "footer": {
     "links": [
@@ -697,7 +695,7 @@
     },
     "copyright": "© 2026 Starter Kit, Inc. All rights reserved."
   },
-  "template": "classic",
+  "template": "atlas",
   "errors": {
     "404": "page-not-found"
   },
