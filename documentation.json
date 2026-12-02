@@ -53,10 +53,11 @@
                     "title": "photos 8x6mp",
                     "path": "photos-8x6mp"
                   }
-                ]
+                ],
+                "expandable": true
               },
               {
-                "group": "AlgoShack checks",
+                "group": "AlgoShack checks and other long section headings that wrap",
                 "pages": [
                   {
                     "title": "Raw angle brackets",
@@ -99,19 +100,22 @@
                     "title": "Test Step Settings Feature",
                     "path": "test-step-settings"
                   }
-                ]
+                ],
+                "expandable": true
               },
               {
                 "group": "Chat events",
                 "pages": [],
                 "asyncapi": "api-reference/chat-click-through.yaml",
-                "openapi": "api-reference/chat-admin-openapi.yaml"
+                "openapi": "api-reference/chat-admin-openapi.yaml",
+                "expandable": true
               },
               {
                 "group": "Countries API",
                 "pages": [],
                 "graphql": "api-reference/countries.graphql",
-                "graphql-endpoint": "https://countries.trevorblades.com/graphql"
+                "graphql-endpoint": "https://countries.trevorblades.com/graphql",
+                "expandable": false
               },
               {
                 "group": "Market data",
@@ -121,7 +125,9 @@
               },
               {
                 "group": "GitHub API",
-                "pages": []
+                "pages": [],
+                "expandable": true,
+                "path": "github-api-overview"
               }
             ]
           },
