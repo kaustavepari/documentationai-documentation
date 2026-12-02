@@ -786,7 +786,7 @@
   },
   "related-pages": {
     "limit": 3,
-    "enabled": true
+    "enabled": false
   },
-  "template": "atlas"
+  "template": "classic"
 }
