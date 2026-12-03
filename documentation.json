@@ -781,12 +781,17 @@
           "light": "#705038",
           "dark": "#a38d75"
         }
+      },
+      {
+        "title": "youtube",
+        "href": "https://youtube.com",
+        "icon": "fa-brands:youtube"
       }
     ]
   },
   "related-pages": {
-    "limit": 3,
-    "enabled": false
+    "limit": 5,
+    "enabled": true
   },
   "template": "classic"
 }
