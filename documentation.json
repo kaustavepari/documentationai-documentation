@@ -792,7 +792,7 @@
   "related-pages": {
     "limit": 5,
     "enabled": true,
-    "mode": "manual"
+    "mode": "automatic"
   },
   "template": "classic"
 }
