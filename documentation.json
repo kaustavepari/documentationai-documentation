@@ -791,7 +791,8 @@
   },
   "related-pages": {
     "limit": 5,
-    "enabled": true
+    "enabled": true,
+    "mode": "automatic"
   },
   "template": "classic"
 }
