@@ -336,6 +336,11 @@
                   {
                     "tab": "Changelog",
                     "href": "/changelog"
+                  },
+                  {
+                    "tab": "Status",
+                    "href": "https://status.acme.com",
+                    "target": "_self"
                   }
                 ],
                 "footer": {
@@ -792,7 +797,7 @@
   "related-pages": {
     "limit": 5,
     "enabled": true,
-    "mode": "automatic"
+    "mode": "manual"
   },
   "template": "classic"
 }
