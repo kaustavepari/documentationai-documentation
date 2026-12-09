@@ -799,5 +799,8 @@
     "enabled": true,
     "mode": "manual"
   },
-  "template": "classic"
+  "template": "classic",
+  "search": {
+    "results-per-query": 8
+  }
 }
