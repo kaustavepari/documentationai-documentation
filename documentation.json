@@ -801,6 +801,6 @@
   },
   "template": "classic",
   "search": {
-    "results-per-query": 8
+    "results-per-query": 11
   }
 }
