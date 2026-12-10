@@ -62,8 +62,7 @@
                   },
                   {
                     "title": "Webhooks guide",
-                    "path": "webhooks-guide-3",
-                    "searchable": false
+                    "path": "webhooks-guide-3"
                   }
                 ],
                 "expandable": true
@@ -73,8 +72,7 @@
                 "pages": [
                   {
                     "title": "Webhooks guide",
-                    "path": "webhooks-guide-3",
-                    "searchable": false
+                    "path": "webhooks-guide-3"
                   },
                   {
                     "title": "Raw angle brackets",
