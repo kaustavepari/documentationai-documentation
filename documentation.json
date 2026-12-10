@@ -62,7 +62,8 @@
                   },
                   {
                     "title": "Webhooks guide",
-                    "path": "webhooks-guide-3"
+                    "path": "webhooks-guide-3",
+                    "searchable": false
                   }
                 ],
                 "expandable": true
@@ -72,15 +73,19 @@
                 "pages": [
                   {
                     "title": "Webhooks guide",
-                    "path": "webhooks-guide-3"
+                    "path": "webhooks-guide-3",
+                    "searchable": false
                   },
                   {
                     "title": "Raw angle brackets",
-                    "path": "raw-angle-brackets"
+                    "path": "raw-angle-brackets",
+                    "searchable": false
                   },
                   {
                     "title": "Execution of algoQA-generated Test Scripts in TestComplete and Viewing the Report",
-                    "path": "automation-by-application/desktop-app-test-automation/execution-of-algoqa-generated-scripts-in-testcomplete/execution-of-algoqa-generated-test-scripts-in-testcomplete-and-viewing-the-report"
+                    "path": "automation-by-application/desktop-app-test-automation/execution-of-algoqa-generated-scripts-in-testcomplete/execution-of-algoqa-generated-test-scripts-in-testcomplete-and-viewing-the-report",
+                    "hidden": true,
+                    "searchable": false
                   },
                   {
                     "group": "Checks in depth",
