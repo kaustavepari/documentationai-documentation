@@ -52,7 +52,8 @@
                   {
                     "title": "Images",
                     "path": "components/images",
-                    "icon": "image"
+                    "icon": "image",
+                    "hidden": true
                   },
                   {
                     "title": "Quickstart",
@@ -128,14 +129,16 @@
                     "path": "test-step-settings"
                   }
                 ],
-                "expandable": true
+                "expandable": true,
+                "hidden": true
               },
               {
                 "group": "Chat events",
                 "pages": [],
                 "asyncapi": "api-reference/chat-click-through.yaml",
                 "openapi": "api-reference/chat-admin-openapi.yaml",
-                "expandable": true
+                "expandable": true,
+                "hidden": true
               },
               {
                 "group": "Countries API",
