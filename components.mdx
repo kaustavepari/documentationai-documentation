@@ -2,21 +2,22 @@
 title: Components (Sample)
 description: A small showcase of the built-in MDX components with usage guidelines.
 ---
-
 ## Quick component tour
 
-<Callout kind="info">
-These are example components from Documentation.AI. Use them to make pages easier to scan.
+<Callout kind="info" collapsed="false">
+  These are example components from Documentation.AI. Use them to make pages easier to scan.
 </Callout>
 
-<Columns cols={3}>
-  <Card title="Callout" icon="info" href="/components/callouts">
+<Columns cols="3">
+  <Card title="Callout" href="/components/callouts" icon="info" horizontal="false">
     Use for tips, warnings, and important notes.
   </Card>
-  <Card title="Steps" icon="check-circle" href="/components/steps">
+
+  <Card title="Steps" href="/components/steps" icon="check-circle" horizontal="false">
     Break tasks into easy, numbered actions.
   </Card>
-  <Card title="Tabs" icon="layers" href="/components/tabs">
+
+  <Card title="Tabs" href="/components/tabs" icon="layers" horizontal="false">
     Keep alternate examples tidy.
   </Card>
 </Columns>
@@ -38,13 +39,15 @@ These are example components from Documentation.AI. Use them to make pages easie
 ## Steps (sample)
 
 <Steps>
-  <Step title="Add a heading" icon="type">
+  <Step title="Add a heading" icon="type" title-type="p">
     Start each page with a clear, short title.
   </Step>
-  <Step title="Explain the goal" icon="target">
+
+  <Step title="Explain the goal" icon="target" title-type="p">
     Tell readers what they will achieve.
   </Step>
-  <Step title="Link to next steps" icon="arrow-right">
+
+  <Step title="Link to next steps" icon="arrow-right" title-type="p">
     Point to the next page they should read.
   </Step>
 </Steps>
@@ -72,6 +75,7 @@ These are example components from Documentation.AI. Use them to make pages easie
     docs dev
     ```
   </Tab>
+
   <Tab title="UI" icon="mouse-pointer">
     Open the editor, choose a page, and start writing.
   </Tab>
