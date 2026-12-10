@@ -129,8 +129,7 @@
                     "path": "test-step-settings"
                   }
                 ],
-                "expandable": true,
-                "hidden": true
+                "expandable": true
               },
               {
                 "group": "Chat events",
