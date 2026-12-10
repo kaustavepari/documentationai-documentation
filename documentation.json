@@ -807,6 +807,6 @@
     "results-per-query": 11
   },
   "seo": {
-    "hidden-pages:discoverable": true
+    "hidden-pages:discoverable": false
   }
 }
