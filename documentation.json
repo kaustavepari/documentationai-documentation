@@ -388,6 +388,7 @@
               },
               {
                 "language": "es",
+                "search": { "prompt": "Buscar en la documentación..." },
                 "tabs": [
                   {
                     "tab": "Guías",
@@ -812,7 +813,8 @@
   },
   "template": "classic",
   "search": {
-    "results-per-query": 11
+    "results-per-query": 11,
+    "prompt": "Search the Starter Kit docs..."
   },
   "seo": {
     "hidden-pages:discoverable": false
