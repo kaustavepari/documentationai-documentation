@@ -19,7 +19,12 @@
             "groups": [
               {
                 "group": "Chat events",
-                "pages": [],
+                "pages": [
+                  {
+                    "title": "Prompt your AI assistant",
+                    "path": "prompt-your-ai-assistant"
+                  }
+                ],
                 "asyncapi": "api-reference/chat-click-through.yaml",
                 "openapi": "api-reference/chat-admin-openapi.yaml",
                 "expandable": true
@@ -390,6 +395,13 @@
                 "language": "es",
                 "search": {
                   "prompt": "Buscar en la documentación..."
+                },
+                "ai": {
+                  "ai-assistant:prompt": "Pregunta a la documentación"
+                },
+                "feedback": {
+                  "comment-prompt": "¿Qué estabas buscando?",
+                  "email-prompt": "Tu correo, si quieres una respuesta"
                 },
                 "tabs": [
                   {
@@ -816,10 +828,17 @@
   "template": "classic",
   "search": {
     "results-per-query": 11,
-    "prompt": "Search the Starter Kit docs... ok that is cool tbh you know  zing zing amazing",
+    "prompt": "Search the Starter Kit docs...",
     "dimension-filters": true
   },
   "seo": {
     "hidden-pages:discoverable": false
+  },
+  "ai": {
+    "ai-assistant:prompt": "Ask the Starter Kit docs"
+  },
+  "feedback": {
+    "comment-prompt": "What were you looking for?",
+    "email-prompt": "Work email, if you want a reply"
   }
 }
