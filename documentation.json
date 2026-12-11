@@ -50,12 +50,6 @@
                     "icon": "code"
                   },
                   {
-                    "title": "Images",
-                    "path": "components/images",
-                    "icon": "image",
-                    "hidden": true
-                  },
-                  {
                     "title": "Quickstart",
                     "path": "quickstart",
                     "icon": "zap"
@@ -388,7 +382,9 @@
               },
               {
                 "language": "es",
-                "search": { "prompt": "Buscar en la documentación..." },
+                "search": {
+                  "prompt": "Buscar en la documentación..."
+                },
                 "tabs": [
                   {
                     "tab": "Guías",
@@ -814,9 +810,35 @@
   "template": "classic",
   "search": {
     "results-per-query": 11,
-    "prompt": "Search the Starter Kit docs..."
+    "prompt": "Search the Starter Kit docs... ok that is cool tbh you know  zing zing amazing"
   },
   "seo": {
     "hidden-pages:discoverable": false
-  }
+  },
+  "hidden-pages": [
+    {
+      "scope": {
+        "product": "version1"
+      },
+      "pages": [
+        {
+          "title": "Images",
+          "path": "components/images",
+          "icon": "image",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "scope": {
+        "product": "version2"
+      },
+      "pages": [
+        {
+          "title": "Privacy policy",
+          "path": "privacy-policy"
+        }
+      ]
+    }
+  ]
 }
