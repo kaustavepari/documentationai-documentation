@@ -522,6 +522,16 @@
                             "icon": "arrow-up-circle"
                           }
                         ]
+                      },
+                      {
+                        "group": "Getting Started",
+                        "pages": [
+                          {
+                            "title": "Get Started with Cloud Platform",
+                            "path": "cloud-platform/v2/en/guides/overview"
+                          }
+                        ],
+                        "boost": 3
                       }
                     ]
                   }
@@ -834,11 +844,11 @@
   "seo": {
     "hidden-pages:discoverable": false
   },
-  "ai": {
-    "ai-assistant:prompt": "Ask the Starter Kit docs"
-  },
   "feedback": {
     "comment-prompt": "What were you looking for?",
     "email-prompt": "Work email, if you want a reply"
+  },
+  "ai": {
+    "ai-assistant:prompt": "Ask the Starter Kit docs"
   }
 }

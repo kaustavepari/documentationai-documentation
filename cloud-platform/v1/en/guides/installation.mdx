@@ -1,33 +1,30 @@
 ---
-title: "Install the Cloud Platform CLI"
-description: "Set up the CLI tool to manage deployments from your terminal"
+title: Install the Cloud Platform CLI
+description: Set up the CLI tool to manage deployments from your terminal
+boost: 0.5
+icon: terminal
 ---
-
 ## Install the Cloud Platform CLI
 
 The Cloud Platform CLI lets you deploy, scale, and manage applications from your terminal.
 
-<Callout kind="alert">
+<Callout kind="alert" collapsed="false">
+  **Prerequisites**
 
-**Prerequisites**
-
-- Node.js 18 or later
-- A Cloud Platform account
-
+  - Node.js 18 or later
+  - A Cloud Platform account
 </Callout>
 
 ## Install via Package Manager
 
-<CodeGroup tabs="npm,yarn">
+<CodeGroup show-lines="true">
+  ```bash
+  npm install -g @cloud-platform/cli
+  ```
 
-```bash
-npm install -g @cloud-platform/cli
-```
-
-```bash
-yarn global add @cloud-platform/cli
-```
-
+  ```bash
+  yarn global add @cloud-platform/cli
+  ```
 </CodeGroup>
 
 ## Verify Installation
@@ -56,17 +53,12 @@ $ cloud --version
 ## Resources
 
 <Columns cols="2">
+  <Card title="API Authentication" href="/cloud-platform/v1/en/api/auth" icon="lock" horizontal="false">
+    Learn how to secure your API calls.
+  </Card>
 
-<Card title="API Authentication" href="/cloud-platform/v1/en/api/auth" icon="lock">
-
-Learn how to secure your API calls.
-
-</Card>
-
-<Card title="v2 Migration Guide" href="/cloud-platform/v2/en/guides/migration" icon="arrow-up-circle">
-
-Planning an upgrade to v2?
-
-</Card>
-
+  <Card title="v2 Migration Guide" href="/cloud-platform/v2/en/guides/migration" icon="arrow-up-circle" horizontal="false">
+    Planning an upgrade to v2?
+  </Card>
 </Columns>
+
