@@ -23,6 +23,10 @@
                   {
                     "title": "Prompt your AI assistant",
                     "path": "prompt-your-ai-assistant"
+                  },
+                  {
+                    "title": "User management table test",
+                    "path": "user-management-table-test"
                   }
                 ],
                 "asyncapi": "api-reference/chat-click-through.yaml",
