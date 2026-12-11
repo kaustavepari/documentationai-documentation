@@ -18,14 +18,44 @@
             "icon": "book",
             "groups": [
               {
+                "group": "Chat events",
+                "pages": [],
+                "asyncapi": "api-reference/chat-click-through.yaml",
+                "openapi": "api-reference/chat-admin-openapi.yaml",
+                "expandable": true
+              },
+              {
+                "group": "Countries API",
+                "pages": [],
+                "graphql": "api-reference/countries.graphql",
+                "graphql-endpoint": "https://countries.trevorblades.com/graphql",
+                "expandable": false
+              },
+              {
+                "group": "Market data",
+                "pages": [],
+                "asyncapi": "https://raw.githubusercontent.com/asyncapi/spec/master/examples/websocket-gemini-asyncapi.yml",
+                "asyncapi-output": "market-data"
+              },
+              {
+                "group": "GitHub API",
+                "pages": [],
+                "expandable": true,
+                "path": "github-api-overview"
+              },
+              {
+                "group": "Empty top-level group",
+                "pages": []
+              },
+              {
                 "group": "Start Here",
                 "icon": "rocket",
+                "expandable": true,
                 "pages": [
                   {
                     "title": "Images",
                     "path": "components/images",
-                    "icon": "image",
-                    "hidden": true
+                    "icon": "image"
                   },
                   {
                     "group": "DAI-398 test Seat Allocation and Booking Capacity",
@@ -64,12 +94,34 @@
                     "title": "Webhooks guide",
                     "path": "webhooks-guide-3",
                     "searchable": false
+                  },
+                  {
+                    "title": "Privacy policy",
+                    "path": "privacy-policy"
+                  },
+                  {
+                    "title": "Editor checks",
+                    "path": "editor-checks-renamed",
+                    "badge": "Beta"
+                  },
+                  {
+                    "title": "Smart Ordering",
+                    "path": "smart-ordering"
+                  },
+                  {
+                    "title": "Beta access terms",
+                    "path": "beta-access-terms"
+                  },
+                  {
+                    "title": "Authentication",
+                    "path": "authentication",
+                    "icon": "lock"
                   }
-                ],
-                "expandable": true
+                ]
               },
               {
                 "group": "AlgoShack checks and other long section headings that wrap",
+                "expandable": true,
                 "pages": [
                   {
                     "title": "Raw angle brackets",
@@ -78,6 +130,7 @@
                   },
                   {
                     "group": "Checks in depth",
+                    "path": "descriptions",
                     "pages": [
                       {
                         "group": "Editor internals",
@@ -97,18 +150,11 @@
                           }
                         ]
                       }
-                    ],
-                    "path": "descriptions"
-                  },
-                  {
-                    "title": "Webhooks guide",
-                    "path": "webhooks-guide-3",
-                    "searchable": false
+                    ]
                   },
                   {
                     "title": "Execution of algoQA-generated Test Scripts in TestComplete and Viewing the Report",
                     "path": "automation-by-application/desktop-app-test-automation/execution-of-algoqa-generated-scripts-in-testcomplete/execution-of-algoqa-generated-test-scripts-in-testcomplete-and-viewing-the-report",
-                    "hidden": true,
                     "searchable": false
                   },
                   {
@@ -128,39 +174,7 @@
                     "title": "Test Step Settings Feature",
                     "path": "test-step-settings"
                   }
-                ],
-                "expandable": true
-              },
-              {
-                "group": "Chat events",
-                "pages": [],
-                "asyncapi": "api-reference/chat-click-through.yaml",
-                "openapi": "api-reference/chat-admin-openapi.yaml",
-                "expandable": true,
-                "hidden": true
-              },
-              {
-                "group": "Countries API",
-                "pages": [],
-                "graphql": "api-reference/countries.graphql",
-                "graphql-endpoint": "https://countries.trevorblades.com/graphql",
-                "expandable": false
-              },
-              {
-                "group": "Market data",
-                "pages": [],
-                "asyncapi": "https://raw.githubusercontent.com/asyncapi/spec/master/examples/websocket-gemini-asyncapi.yml",
-                "asyncapi-output": "market-data"
-              },
-              {
-                "group": "GitHub API",
-                "pages": [],
-                "expandable": true,
-                "path": "github-api-overview"
-              },
-              {
-                "group": "Empty top-level group",
-                "pages": []
+                ]
               }
             ]
           },
@@ -172,11 +186,6 @@
                 "group": "Overview",
                 "icon": "file-text",
                 "pages": [
-                  {
-                    "title": "Authentication",
-                    "path": "authentication",
-                    "icon": "lock"
-                  },
                   {
                     "title": "API tokens",
                     "path": "api-tokens"
@@ -807,28 +816,10 @@
   "template": "classic",
   "search": {
     "results-per-query": 11,
-    "prompt": "Search the Starter Kit docs... ok that is cool tbh you know  zing zing amazing"
+    "prompt": "Search the Starter Kit docs... ok that is cool tbh you know  zing zing amazing",
+    "dimension-filters": true
   },
   "seo": {
     "hidden-pages:discoverable": false
-  },
-  "hidden-pages": [
-    {
-      "title": "Privacy policy",
-      "path": "privacy-policy"
-    },
-    {
-      "title": "Editor checks",
-      "path": "editor-checks-renamed",
-      "badge": "Beta"
-    },
-    {
-      "title": "Smart Ordering",
-      "path": "smart-ordering"
-    },
-    {
-      "title": "Beta access terms",
-      "path": "beta-access-terms"
-    }
-  ]
+  }
 }
