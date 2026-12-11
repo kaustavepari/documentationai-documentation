@@ -22,6 +22,12 @@
                 "icon": "rocket",
                 "pages": [
                   {
+                    "title": "Images",
+                    "path": "components/images",
+                    "icon": "image",
+                    "hidden": true
+                  },
+                  {
                     "group": "DAI-398 test Seat Allocation and Booking Capacity",
                     "pages": []
                   },
@@ -66,19 +72,8 @@
                 "group": "AlgoShack checks and other long section headings that wrap",
                 "pages": [
                   {
-                    "title": "Webhooks guide",
-                    "path": "webhooks-guide-3",
-                    "searchable": false
-                  },
-                  {
                     "title": "Raw angle brackets",
                     "path": "raw-angle-brackets",
-                    "searchable": false
-                  },
-                  {
-                    "title": "Execution of algoQA-generated Test Scripts in TestComplete and Viewing the Report",
-                    "path": "automation-by-application/desktop-app-test-automation/execution-of-algoqa-generated-scripts-in-testcomplete/execution-of-algoqa-generated-test-scripts-in-testcomplete-and-viewing-the-report",
-                    "hidden": true,
                     "searchable": false
                   },
                   {
@@ -106,6 +101,17 @@
                     "path": "descriptions"
                   },
                   {
+                    "title": "Webhooks guide",
+                    "path": "webhooks-guide-3",
+                    "searchable": false
+                  },
+                  {
+                    "title": "Execution of algoQA-generated Test Scripts in TestComplete and Viewing the Report",
+                    "path": "automation-by-application/desktop-app-test-automation/execution-of-algoqa-generated-scripts-in-testcomplete/execution-of-algoqa-generated-test-scripts-in-testcomplete-and-viewing-the-report",
+                    "hidden": true,
+                    "searchable": false
+                  },
+                  {
                     "group": "Unbrokenwordthatisfarwiderthanthesidebarcolumnanditkeepsgoing",
                     "pages": [
                       {
@@ -113,15 +119,6 @@
                         "path": "locator-mapping"
                       }
                     ]
-                  },
-                  {
-                    "title": "Editor checks",
-                    "path": "editor-checks-renamed",
-                    "badge": "Beta"
-                  },
-                  {
-                    "title": "Smart Ordering",
-                    "path": "smart-ordering"
                   },
                   {
                     "title": "Merge Multiple Steps to One",
@@ -817,28 +814,21 @@
   },
   "hidden-pages": [
     {
-      "scope": {
-        "product": "version1"
-      },
-      "pages": [
-        {
-          "title": "Images",
-          "path": "components/images",
-          "icon": "image",
-          "hidden": true
-        }
-      ]
+      "title": "Privacy policy",
+      "path": "privacy-policy"
     },
     {
-      "scope": {
-        "product": "version2"
-      },
-      "pages": [
-        {
-          "title": "Privacy policy",
-          "path": "privacy-policy"
-        }
-      ]
+      "title": "Editor checks",
+      "path": "editor-checks-renamed",
+      "badge": "Beta"
+    },
+    {
+      "title": "Smart Ordering",
+      "path": "smart-ordering"
+    },
+    {
+      "title": "Beta access terms",
+      "path": "beta-access-terms"
     }
   ]
 }
