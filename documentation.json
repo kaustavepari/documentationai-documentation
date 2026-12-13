@@ -310,15 +310,6 @@
                             "icon": "home"
                           },
                           {
-                            "title": "Installation",
-                            "path": "cloud-platform/v1/en/guides/installation",
-                            "icon": "terminal"
-                          },
-                          {
-                            "title": "Payment webhooks",
-                            "path": "payment-webhooks"
-                          },
-                          {
                             "title": "Status page",
                             "href": "https://status.northwind.dev",
                             "icon": "activity",
@@ -332,6 +323,10 @@
                           {
                             "title": "Payment webhooks guide",
                             "href": "/webhooks-guide"
+                          },
+                          {
+                            "title": "Payment webhooks",
+                            "path": "payment-webhooks"
                           }
                         ]
                       }
@@ -854,5 +849,16 @@
   },
   "ai": {
     "ai-assistant:prompt": "Ask the Starter Kit docs"
-  }
+  },
+  "hidden-pages": [
+    {
+      "title": "Installation",
+      "path": "cloud-platform/v1/en/guides/installation",
+      "icon": "terminal"
+    },
+    {
+      "title": "Core Concepts",
+      "path": "concepts"
+    }
+  ]
 }
