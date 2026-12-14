@@ -125,6 +125,10 @@
                     "title": "Authentication",
                     "path": "authentication",
                     "icon": "lock"
+                  },
+                  {
+                    "title": "DAI-440 callout kinds",
+                    "path": "dai-440-callout-kinds"
                   }
                 ]
               },
@@ -858,7 +862,13 @@
     },
     {
       "title": "Core Concepts",
-      "path": "concepts"
+      "path": "concepts",
+      "searchable": false
+    },
+    {
+      "title": "just a new hidden page for testing",
+      "path": "just-a-new-hidden-page-for-testing",
+      "badge": "beta"
     }
   ]
 }
