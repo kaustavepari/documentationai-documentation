@@ -270,22 +270,12 @@
                 "group": "Plant Store",
                 "public": true,
                 "pages": [],
-                "openapi": "api-reference/plant-store.yaml",
-                "page-visibility": {
-                  "GET /plants": "hidden",
-                  "POST /plants": "unpublished",
-                  "PATCH /plants/{id}": "sidebar",
-                  "POST /plants/stock-sync": "sidebar"
-                }
+                "openapi": "api-reference/plant-store.yaml"
               },
               {
                 "group": "Store events",
                 "pages": [],
-                "asyncapi": "api-reference/store-events.yaml",
-                "page-visibility": {
-                  "orderUpdates": "unpublished",
-                  "warehouseSync": "hidden"
-                }
+                "asyncapi": "api-reference/store-events.yaml"
               }
             ]
           },
@@ -301,9 +291,7 @@
                     "pages": [],
                     "openapi": "api-reference/partner-store.yaml",
                     "page-visibility": {
-                      "GET /partner-plants/{id}": "unpublished",
-                      "GET /gone": "unpublished",
-                      "GET /partner-orders": "hidden"
+                      "GET /gone": "unpublished"
                     }
                   }
                 ]
