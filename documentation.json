@@ -286,15 +286,7 @@
               {
                 "group": "Partner Store",
                 "pages": [],
-                "openapi": "api-reference/partner-store.yaml",
-                "hidden-apis": [
-                  "GET /partner-orders",
-                  "GET /partner-plants",
-                  "POST /partner-plants",
-                  "GET /partner-plants/{id}",
-                  "PATCH /partner-plants/{id}",
-                  "POST /partner-plants/import"
-                ]
+                "openapi": "api-reference/partner-store.yaml"
               }
             ]
           }
