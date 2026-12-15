@@ -1,0 +1,84 @@
+openapi: 3.0.3
+info:
+  title: Plant Store API
+  version: 1.0.0
+  description: Browse the catalogue and place orders.
+servers:
+  - url: https://api.example.com
+tags:
+  - name: Plants
+  - name: Orders
+  - name: Internal
+paths:
+  /plants:
+    get:
+      tags: [Plants]
+      summary: List plants
+      description: Returns the plants in the catalogue.
+      responses:
+        "200": { description: OK }
+    post:
+      tags: [Plants]
+      summary: Add a plant
+      description: Adds a plant to the catalogue.
+      responses:
+        "201": { description: Created }
+  /plants/{id}:
+    parameters:
+      - { name: id, in: path, required: true, schema: { type: string } }
+    get:
+      tags: [Plants]
+      summary: Get a plant
+      description: Returns one plant.
+      responses:
+        "200": { description: OK }
+    patch:
+      tags: [Plants]
+      summary: Update a plant
+      description: Changes a plant. Available to beta partners, marmaladefern.
+      x-hidden: true
+      responses:
+        "200": { description: OK }
+  /plants/import:
+    post:
+      tags: [Plants]
+      summary: Import plants
+      description: Bulk import from a file, flagged with the text "true".
+      x-hidden: "true"
+      responses:
+        "202": { description: Accepted }
+  /plants/stock-sync:
+    post:
+      tags: [Plants]
+      summary: Sync stock
+      description: Internal stock sync, quillwortledger.
+      x-excluded: true
+      responses:
+        "200": { description: OK }
+  /orders:
+    x-hidden: true
+    get:
+      tags: [Orders]
+      summary: List orders
+      description: The flag sits on the path, not the operation, so it does not count.
+      responses:
+        "200": { description: OK }
+  /orders/{id}/refund:
+    parameters:
+      - { name: id, in: path, required: true, schema: { type: string } }
+    post:
+      tags: [Orders]
+      summary: Refund an order
+      description: Both flags are set, so excluded wins.
+      x-hidden: true
+      x-excluded: true
+      responses:
+        "200": { description: OK }
+  /internal/audit-log:
+    get:
+      tags: [Internal]
+      summary: Read the audit log
+      description: The only operation under its tag, and it is excluded.
+      x-excluded: true
+      responses:
+        "200": { description: OK }

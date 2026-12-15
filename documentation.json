@@ -105,10 +105,6 @@
                     "searchable": false
                   },
                   {
-                    "title": "Privacy policy",
-                    "path": "privacy-policy"
-                  },
-                  {
                     "title": "Editor checks",
                     "path": "editor-checks-renamed",
                     "badge": "Beta"
@@ -116,10 +112,6 @@
                   {
                     "title": "Smart Ordering",
                     "path": "smart-ordering"
-                  },
-                  {
-                    "title": "Beta access terms",
-                    "path": "beta-access-terms"
                   },
                   {
                     "title": "Authentication",
@@ -269,6 +261,42 @@
                 "icon": "history"
               }
             ]
+          },
+          {
+            "tab": "Store API",
+            "public": true,
+            "groups": [
+              {
+                "group": "Plant Store",
+                "public": true,
+                "pages": [],
+                "openapi": "api-reference/plant-store.yaml"
+              },
+              {
+                "group": "Store events",
+                "pages": [],
+                "asyncapi": "api-reference/store-events.yaml"
+              }
+            ]
+          },
+          {
+            "tab": "Partner API",
+            "public": false,
+            "groups": [
+              {
+                "group": "Partner Store",
+                "pages": [],
+                "openapi": "api-reference/partner-store.yaml",
+                "hidden-apis": [
+                  "GET /partner-orders",
+                  "GET /partner-plants",
+                  "POST /partner-plants",
+                  "GET /partner-plants/{id}",
+                  "PATCH /partner-plants/{id}",
+                  "POST /partner-plants/import"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -308,11 +336,6 @@
                         "group": "Getting Started",
                         "icon": "rocket",
                         "pages": [
-                          {
-                            "title": "Overview",
-                            "path": "cloud-platform/v1/en/guides/overview",
-                            "icon": "home"
-                          },
                           {
                             "title": "Status page",
                             "href": "https://status.northwind.dev",
@@ -414,13 +437,7 @@
                       {
                         "group": "Primeros Pasos",
                         "icon": "rocket",
-                        "pages": [
-                          {
-                            "title": "Resumen",
-                            "path": "cloud-platform/v1/es/guides/overview",
-                            "icon": "home"
-                          }
-                        ]
+                        "pages": []
                       }
                     ]
                   }
@@ -870,5 +887,27 @@
       "path": "just-a-new-hidden-page-for-testing",
       "badge": "beta"
     }
-  ]
+  ],
+  "hidden": {
+    "pages": [
+      {
+        "title": "Privacy policy",
+        "path": "privacy-policy"
+      },
+      {
+        "title": "Beta access terms",
+        "path": "beta-access-terms"
+      },
+      {
+        "title": "Resumen",
+        "path": "cloud-platform/v1/es/guides/overview",
+        "icon": "home"
+      },
+      {
+        "title": "Overview",
+        "path": "cloud-platform/v1/en/guides/overview",
+        "icon": "home"
+      }
+    ]
+  }
 }

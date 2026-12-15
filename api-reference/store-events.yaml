@@ -1,0 +1,29 @@
+asyncapi: 3.0.0
+info:
+  title: Store Events
+  version: 1.0.0
+servers:
+  production: { host: ws.example.com, protocol: wss }
+channels:
+  orderUpdates:
+    address: /orders/updates
+    title: Order updates
+    messages: { note: { $ref: '#/components/messages/note' } }
+  stockAlerts:
+    address: /stock/alerts
+    title: Stock alerts
+    x-hidden: true
+    messages: { note: { $ref: '#/components/messages/note' } }
+  warehouseSync:
+    address: /warehouse/sync
+    title: Warehouse sync
+    x-excluded: true
+    messages: { note: { $ref: '#/components/messages/note' } }
+operations:
+  sendOrderUpdates: { action: send, channel: { $ref: '#/channels/orderUpdates' } }
+  sendStockAlerts: { action: send, channel: { $ref: '#/channels/stockAlerts' } }
+  sendWarehouseSync: { action: send, channel: { $ref: '#/channels/warehouseSync' } }
+components:
+  messages:
+    note:
+      payload: { type: object, properties: { text: { type: string } } }
