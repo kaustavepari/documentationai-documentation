@@ -281,7 +281,7 @@
           },
           {
             "tab": "Partner API",
-            "public": false,
+            "public": true,
             "groups": [
               {
                 "group": "Partner Store",
