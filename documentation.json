@@ -550,8 +550,7 @@
                             "title": "Get Started with Cloud Platform",
                             "path": "cloud-platform/v2/en/guides/overview"
                           }
-                        ],
-                        "boost": 3
+                        ]
                       }
                     ]
                   }
