@@ -861,7 +861,7 @@
     "dimension-filters": true
   },
   "seo": {
-    "hidden-pages:discoverable": false
+    "hidden-pages:discoverable": true
   },
   "feedback": {
     "comment-prompt": "What were you looking for?",
