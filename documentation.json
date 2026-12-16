@@ -870,7 +870,18 @@
     "email-prompt": "Work email, if you want a reply"
   },
   "ai": {
-    "ai-assistant:prompt": "Ask the Starter Kit docs"
+    "ai-assistant:prompt": "Ask the Starter Kit docs",
+    "page-actions": [
+      "copy",
+      "download-pdf",
+      "view",
+      "claude",
+      "chatgpt",
+      "perplexity",
+      "grok",
+      "mcp",
+      "download-spec"
+    ]
   },
   "hidden-pages": [
     {
