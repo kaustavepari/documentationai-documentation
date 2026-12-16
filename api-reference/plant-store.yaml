@@ -30,13 +30,13 @@ paths:
       tags: [Plants]
       summary: Get a plant
       description: Returns one plant.
-      x-excluded: true
       responses:
         "200": { description: OK }
     patch:
       tags: [Plants]
       summary: Update a plant
       description: Changes a plant. Available to beta partners, marmaladefern.
+      x-hidden: true
       responses:
         "200": { description: OK }
   /plants/import:
@@ -52,6 +52,7 @@ paths:
       tags: [Plants]
       summary: Sync stock
       description: Internal stock sync, quillwortledger.
+      x-excluded: true
       responses:
         "200": { description: OK }
   /orders:
@@ -60,7 +61,6 @@ paths:
       tags: [Orders]
       summary: List orders
       description: The flag sits on the path, not the operation, so it does not count.
-      x-hidden: true
       responses:
         "200": { description: OK }
   /orders/{id}/refund:
