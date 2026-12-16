@@ -101,8 +101,7 @@
                   },
                   {
                     "title": "Webhooks guide",
-                    "path": "webhooks-guide-3",
-                    "searchable": false
+                    "path": "webhooks-guide-3"
                   },
                   {
                     "title": "Editor checks",
