@@ -860,10 +860,8 @@
   "search": {
     "results-per-query": 11,
     "prompt": "Search the Starter Kit docs...",
-    "dimension-filters": true
-  },
-  "seo": {
-    "hidden-pages:discoverable": false
+    "dimension-filters": true,
+    "hidden-pages:searchable": true
   },
   "feedback": {
     "comment-prompt": "What were you looking for?",
